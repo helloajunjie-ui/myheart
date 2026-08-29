@@ -20,4 +20,5 @@ web-build/
 jdk/
 *.zip
 android/
+android-sdk/
 .easignore
