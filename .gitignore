@@ -16,3 +16,8 @@ web-build/
 .test/phone-shot.jpg
 .test/user-upload.png
 .test/shot_seg_*.jpg
+# 本地构建工具与产物（不推送到仓库）
+jdk/
+*.zip
+android/
+.easignore
