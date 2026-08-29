@@ -24,6 +24,12 @@
     },
     "plugins": [
       "expo-secure-store"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "23fb9351-29cc-42db-a7ce-4eeb993cff4b"
+      }
+    },
+    "owner": "zdicn"
   }
 }
