@@ -6,3 +6,13 @@ web-build/
 .DS_Store
 .env
 .env.local
+*.apk
+.test/*.png
+.test/*.jpg
+.test/*.jpeg
+.test/bundle-*.js
+.test/ui*.xml
+.test/expo-qr.png
+.test/phone-shot.jpg
+.test/user-upload.png
+.test/shot_seg_*.jpg
