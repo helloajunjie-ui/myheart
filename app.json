@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "内心",
+    "slug": "neixin",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F9F9F7",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "backgroundColor": "#F9F9F7",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.neixin.app"
+    },
+    "android": {
+      "package": "com.neixin.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#F9F9F7"
+      }
+    },
+    "plugins": [
+      "expo-secure-store"
+    ]
+  }
+}
